@@ -39,7 +39,7 @@ body::before {
   display: flex;
   align-items: center;
   justify-content: space-evenly;
-  perspective: 30000px;
+  perspective: 3500px;
 }
 .s-card {
   border: 0.5rem solid white;
